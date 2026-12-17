@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portfólio de Leandro Dev 7. Projetos próprios de desenvolvimento web, finanças, logística e gestão esportiva." />
+    <meta name="theme-color" content="#0b131e" />
+    <title>Leandro Dev 7 | Portfólio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="pular-conteudo" href="#projetos">Pular para os projetos</a>
+    <header class="topo">
+      <a href="#" class="marca" aria-label="Leandro Dev 7, página inicial">Leandro Dev 7</a>
+      <nav aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="https://github.com/Leandrodev7" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </header>
+    <main>
+      <section class="apresentacao" aria-labelledby="titulo-principal">
+        <p class="sobretitulo">PORTFÓLIO DE DESENVOLVIMENTO</p>
+        <h1 id="titulo-principal">Desenvolvedor front-end</h1>
+        <p>Faço projetos próprios para resolver problemas do dia a dia: finanças, entregas, gestão e futebol. Aprendo construindo, testando e melhorando aplicações reais.</p>
+        <p class="tecnologias">HTML, CSS, JavaScript, Supabase, Cloudflare Workers, Git e GitHub.</p>
+      </section>
+      <section id="projetos" aria-labelledby="titulo-projetos">
+        <div class="secao-cabecalho">
+          <div><p class="sobretitulo">TRABALHOS SELECIONADOS</p><h2 id="titulo-projetos">Projetos</h2></div>
+          <span id="contador" class="contador" aria-live="polite"></span>
+        </div>
+        <label class="rotulo-busca" for="busca">Buscar projeto</label>
+        <input type="search" id="busca" placeholder="Nome, tecnologia ou descrição" />
+        <div id="grade" class="grade" aria-live="polite" aria-relevant="additions removals"></div>
+        <p id="vazio" hidden>Nenhum projeto encontrado. Tente outra palavra.</p>
+      </section>
+    </main>
+    <footer><span>© 2026 Leandro Dev 7</span><a href="https://github.com/Leandrodev7" target="_blank" rel="noopener noreferrer">GitHub</a></footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
