@@ -1,63 +1,53 @@
-Leandro | Desenvolvedor em formação 👋
+# Leandro Dev 7
 
-Desenvolvo projetos próprios com foco em aplicações web, organização de dados e soluções para problemas do cotidiano.
+Desenvolvedor front-end em formação. Desenvolvo projetos próprios com foco em aplicações web, organização de dados e soluções para problemas do cotidiano. Aprendo construindo, testando e evoluindo projetos reais.
 
-Estou sempre estudando e colocando novos conhecimentos em prática por meio de projetos reais.
+## Tecnologias e ferramentas
 
-🛠️ Tecnologias e ferramentas
-
-- HTML5
-- CSS3
-- JavaScript
-- Supabase
+- HTML5, CSS3 e JavaScript
+- Supabase e PostgreSQL
 - Cloudflare Workers
 - Git e GitHub
 
-🚀 Projetos
+## Projetos selecionados
 
-💰 Massu | Inteligência Financeira
+### Campeonato Profissional V4
+Plataforma de gerenciamento de campeonatos de futebol, com equipes, classificação, jogos, artilharia e temporadas. Integração com Supabase e controle de acesso administrativo.
 
-Aplicação de gestão financeira e investimentos, com autenticação de usuários, banco de dados e controle individual de informações.
+- [Demonstração](https://campeonato-profissional-v4.leandromassuquetto.workers.dev/)
+- [Repositório](https://github.com/Leandrodev7/Campeonato-Profissional-V4)
 
-🚛 Paraná Log Express
+### Massu Inteligência Financeira
+Aplicação de gestão financeira e investimentos, com autenticação de usuários, banco de dados e informações individuais.
 
-Sistema de apoio à gestão de entregas e transporte, com cálculo de fretes, combustível, pedágios, despesas, lucro e margem.
+- [Demonstração](https://massu-inteligencia-financeira.leandromassuquetto.workers.dev/)
+- [Repositório](https://github.com/Leandrodev7/-Massu-Inteligencia-Financeira)
 
-⚽ Campeonato Profissional
+### Paraná Log Express
+Ferramenta de apoio à gestão de entregas e transporte, com cálculo de frete, combustível, pedágios, despesas, lucro e margem.
 
-Plataforma para gerenciamento de campeonatos de futebol, com cadastro de equipes, classificação, rodadas, mata-mata, artilheiros e temporadas.
+- [Demonstração](https://parana-log-express.leandromassuquetto.workers.dev/)
+- [Repositório](https://github.com/Leandrodev7/Parana-Log-Express)
 
-🚘 Macchina Monitor
+### Macchina Monitor
+Simulador interativo de painel automotivo, com conta-giros e indicadores que respondem à aceleração.
 
-Simulador interativo de painel automotivo, com conta-giros e indicadores que respondem à aceleração do motor.
+- [Demonstração](https://macchina-monitor.leandromassuquetto.workers.dev/)
+- [Repositório](https://github.com/Leandrodev7/Macchina-Monitor)
 
-🪚 ROMA Marcenaria
+### ROMA Marcenaria
+Site de apresentação de serviços e soluções do setor de marcenaria.
 
-Projeto web para apresentação de serviços e soluções do setor de marcenaria.
+- [Demonstração](https://roma-marcenaria.leandromassuquetto.workers.dev/)
+- [Repositório](https://github.com/Leandrodev7/roma-marcenaria)
 
-📚 Estudos e desenvolvimento
+## Portfólio
 
-- Lógica de programação
-- Desenvolvimento web
-- Integração com bancos de dados
-- Segurança de aplicações
-- Organização e manutenção de código
-- Ferramentas de inteligência artificial aplicadas ao desenvolvimento
+O site do portfólio está organizado neste repositório, nos arquivos `index.html`, `style.css` e `script.js`.
 
-📫 Onde me encontrar
+## Contato
 
-"GitHub" (https://github.com/Leandrodev7)
-
-"Massu | Inteligência Financeira" (https://massu-inteligencia-financeira.leandromassuquetto.workers.dev/)
-
-"Paraná Log Express" (https://parana-log-express.leandromassuquetto.workers.dev/)
-
-"Campeonato Profissional" (https://campeonato-profissional-v4.leandromassuquetto.workers.dev/)
-
-"Macchina Monitor" (https://macchina-monitor.leandromassuquetto.workers.dev/)
-
-"ROMA Marcenaria" (https://roma-marcenaria.leandromassuquetto.workers.dev/)
+- [GitHub: Leandrodev7](https://github.com/Leandrodev7)
 
 ---
-
-Aprendendo, desenvolvendo e construindo soluções na prática.
+Construindo soluções na prática.
