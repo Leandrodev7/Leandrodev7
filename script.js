@@ -8,6 +8,13 @@ const projetos = [
     principal: true
   },
   {
+    nome: "CICLO",
+    descricao: "Plataforma de gestão de assinaturas e planos, com cadastro de clientes e fluxo de contratação em ambiente de demonstração. Pagamentos reais desabilitados.",
+    link: "https://ciclo.leandromassuquetto.workers.dev/",
+    repositorio: "https://github.com/Leandrodev7/CICLO",
+    status: "DEMONSTRAÇÃO PÚBLICA"
+  },
+  {
     nome: "Massu Inteligência Financeira",
     descricao: "Aplicação de gestão financeira e investimentos, com autenticação de usuários, banco de dados e informações individuais.",
     link: "https://massu-inteligencia-financeira.leandromassuquetto.workers.dev/",
