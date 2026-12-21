@@ -1,39 +1,44 @@
 const projetos = [
   {
     nome: "Campeonato Profissional V4",
-    descricao: "Plataforma de gerenciamento de campeonatos de futebol, com equipes, classificação, jogos, artilharia e temporadas. Integração com Supabase e controle de acesso administrativo. Testes funcionais de inclusão, exclusão e persistência realizados.",
+    categoria: "Gestão esportiva",
+    descricao: "Aplicação pública para consulta de temporadas, classificação, equipes e histórico de campeonatos. Os dados são disponibilizados por uma projeção pública no Supabase.",
     link: "https://campeonato-profissional-v4.leandromassuquetto.workers.dev/",
     repositorio: "https://github.com/Leandrodev7/Campeonato-Profissional-V4",
-    status: "PUBLICADO · TESTES FUNCIONAIS REALIZADOS",
+    status: "DEMONSTRAÇÃO PÚBLICA",
     principal: true
   },
   {
     nome: "CICLO",
-    descricao: "Plataforma de gestão de assinaturas e planos, com cadastro de clientes e fluxo de contratação em ambiente de demonstração. Pagamentos reais desabilitados.",
+    categoria: "Gestão de assinaturas",
+    descricao: "Plataforma de demonstração para gestão de planos e clientes, com fluxo de contratação simulado. Pagamentos reais e envio automático de e-mails estão desabilitados.",
     link: "https://ciclo.leandromassuquetto.workers.dev/",
-    repositorio: "https://github.com/Leandrodev7/CICLO",
-    status: "DEMONSTRAÇÃO PÚBLICA"
+    repositorio: "https://github.com/Leandrodev7/CICLO"
   },
   {
     nome: "Massu Inteligência Financeira",
-    descricao: "Aplicação de gestão financeira e investimentos, com autenticação de usuários, banco de dados e informações individuais.",
+    categoria: "Finanças",
+    descricao: "Aplicação voltada à organização financeira e ao acompanhamento de informações individuais.",
     link: "https://massu-inteligencia-financeira.leandromassuquetto.workers.dev/",
     repositorio: "https://github.com/Leandrodev7/-Massu-Inteligencia-Financeira"
   },
   {
     nome: "Paraná Log Express",
-    descricao: "Ferramenta de apoio à gestão de entregas e transporte, com cálculo de frete, combustível, pedágios, despesas, lucro e margem.",
+    categoria: "Logística",
+    descricao: "Ferramenta de apoio à gestão de entregas e transporte, com cálculos de frete, combustível, pedágios, despesas, lucro e margem.",
     link: "https://parana-log-express.leandromassuquetto.workers.dev/",
     repositorio: "https://github.com/Leandrodev7/Parana-Log-Express"
   },
   {
     nome: "Macchina Monitor",
-    descricao: "Simulador interativo de painel automotivo. O conta-giros e os indicadores respondem à aceleração.",
+    categoria: "Simulação interativa",
+    descricao: "Simulador de painel automotivo com indicadores visuais que respondem à interação do usuário.",
     link: "https://macchina-monitor.leandromassuquetto.workers.dev/",
     repositorio: "https://github.com/Leandrodev7/Macchina-Monitor"
   },
   {
     nome: "ROMA Marcenaria",
+    categoria: "Site institucional",
     descricao: "Site de apresentação de serviços e soluções do setor de marcenaria.",
     link: "https://roma-marcenaria.leandromassuquetto.workers.dev/",
     repositorio: "https://github.com/Leandrodev7/roma-marcenaria"
@@ -58,16 +63,29 @@ function criarLink(rotulo, endereco) {
   return link;
 }
 
-function criarCartao(projeto) {
+function criarCartao(projeto, indice) {
   const cartao = document.createElement("article");
   cartao.className = projeto.principal ? "projeto principal" : "projeto";
+
+  const topo = document.createElement("div");
+  topo.className = "projeto-topo";
+
+  const numero = document.createElement("span");
+  numero.className = "projeto-numero";
+  numero.textContent = String(indice + 1).padStart(2, "0");
+
+  const categoria = document.createElement("span");
+  categoria.className = "projeto-categoria";
+  categoria.textContent = projeto.categoria;
+
+  topo.append(numero, categoria);
 
   const titulo = document.createElement("h3");
   titulo.textContent = projeto.nome;
 
   const descricao = document.createElement("p");
   descricao.textContent = projeto.descricao;
-  cartao.append(titulo, descricao);
+  cartao.append(topo, titulo, descricao);
 
   if (projeto.status) {
     const status = document.createElement("span");
@@ -78,19 +96,23 @@ function criarCartao(projeto) {
 
   const acoes = document.createElement("div");
   acoes.className = "acoes";
-  acoes.append(criarLink("Abrir demonstração", projeto.link));
-  acoes.append(criarLink("Repositório GitHub", projeto.repositorio));
+  acoes.append(
+    criarLink("Abrir demonstração ↗", projeto.link),
+    criarLink("Ver repositório ↗", projeto.repositorio)
+  );
   cartao.append(acoes);
   return cartao;
 }
 
 function mostrar(termo = "") {
   const pesquisa = limpar(termo.trim());
-  const encontrados = projetos.filter((projeto) =>
-    limpar(projeto.nome + " " + projeto.descricao).includes(pesquisa)
-  );
+  const encontrados = projetos
+    .map((projeto, indice) => ({ projeto, indice }))
+    .filter(({ projeto }) =>
+      limpar(projeto.nome + " " + projeto.categoria + " " + projeto.descricao).includes(pesquisa)
+    );
 
-  grade.replaceChildren(...encontrados.map(criarCartao));
+  grade.replaceChildren(...encontrados.map(({ projeto, indice }) => criarCartao(projeto, indice)));
   vazio.hidden = encontrados.length > 0;
   contador.textContent = encontrados.length + (encontrados.length === 1 ? " projeto" : " projetos");
 }
