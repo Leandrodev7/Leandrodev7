@@ -3,40 +3,87 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Portfólio de Leandro Dev 7. Projetos próprios de desenvolvimento web, finanças, logística e gestão esportiva." />
+    <meta name="description" content="Portfólio de Leandro Dev 7. Projetos próprios de desenvolvimento web, finanças, logística e gestão." />
     <meta name="theme-color" content="#0b131e" />
-    <title>Leandro Dev 7 | Portfólio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+    <title>Leandro Dev 7 | Desenvolvimento e projetos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <a class="pular-conteudo" href="#projetos">Pular para os projetos</a>
     <header class="topo">
-      <a href="#" class="marca" aria-label="Leandro Dev 7, página inicial">Leandro Dev 7</a>
+      <a href="#inicio" class="marca" aria-label="Leandro Dev 7, início">
+        <span class="marca-simbolo">L<span>.</span></span>
+        <span class="marca-texto">LEANDRO <strong>DEV 7</strong></span>
+      </a>
       <nav aria-label="Navegação principal">
         <a href="#projetos">Projetos</a>
-        <a href="https://github.com/Leandrodev7" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#sobre">Sobre</a>
+        <a class="nav-contato" href="https://github.com/Leandrodev7" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
-    <main>
+
+    <main id="inicio">
       <section class="apresentacao" aria-labelledby="titulo-principal">
-        <p class="sobretitulo">PORTFÓLIO DE DESENVOLVIMENTO</p>
-        <h1 id="titulo-principal">Desenvolvedor front-end</h1>
-        <p>Faço projetos próprios para resolver problemas do dia a dia: finanças, entregas, gestão e futebol. Aprendo construindo, testando e melhorando aplicações reais.</p>
-        <p class="tecnologias">HTML, CSS, JavaScript, Supabase, Cloudflare Workers, Git e GitHub.</p>
+        <div class="apresentacao-conteudo">
+          <p class="sobretitulo"><span class="ponto-status"></span> PORTFÓLIO INDEPENDENTE · BRASIL</p>
+          <h1 id="titulo-principal">Tecnologia aplicada a <span>problemas reais.</span></h1>
+          <p class="resumo">Sou Leandro. Desenvolvo projetos próprios para organizar processos, transformar dados em informação útil e resolver desafios do cotidiano.</p>
+          <div class="apresentacao-acoes">
+            <a class="botao-principal" href="#projetos">Explorar projetos <span aria-hidden="true">↓</span></a>
+            <a class="link-secundario" href="https://github.com/Leandrodev7" target="_blank" rel="noopener noreferrer">Ver GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="painel-intro" aria-label="Áreas de atuação">
+          <span class="painel-indice">01 / 03</span>
+          <p class="painel-titulo">Construído na prática.</p>
+          <ul>
+            <li><span>01</span> Aplicações web</li>
+            <li><span>02</span> Dados e automação</li>
+            <li><span>03</span> Soluções para negócios</li>
+          </ul>
+          <span class="painel-rodape">HTML · CSS · JAVASCRIPT</span>
+        </aside>
+        <div class="linha-rodape-hero"><span>INNOVATION · TECHNOLOGY · PERFORMANCE</span><span>SCROLL PARA EXPLORAR ↓</span></div>
       </section>
-      <section id="projetos" aria-labelledby="titulo-projetos">
+
+      <section id="projetos" class="secao-projetos" aria-labelledby="titulo-projetos">
         <div class="secao-cabecalho">
-          <div><p class="sobretitulo">TRABALHOS SELECIONADOS</p><h2 id="titulo-projetos">Projetos</h2></div>
+          <div>
+            <p class="sobretitulo">SELEÇÃO DE TRABALHOS</p>
+            <h2 id="titulo-projetos">Projetos em destaque<span>.</span></h2>
+            <p class="secao-descricao">Aplicações e ferramentas desenvolvidas com objetivos e usos diferentes.</p>
+          </div>
+          <a class="link-secundario link-todos" href="https://github.com/Leandrodev7?tab=repositories" target="_blank" rel="noopener noreferrer">Todos os repositórios <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="filtros-projetos">
+          <label class="rotulo-busca" for="busca">Pesquisar projetos</label>
+          <input type="search" id="busca" placeholder="Buscar por nome ou descrição" autocomplete="off" />
           <span id="contador" class="contador" aria-live="polite"></span>
         </div>
-        <label class="rotulo-busca" for="busca">Buscar projeto</label>
-        <input type="search" id="busca" placeholder="Nome, tecnologia ou descrição" />
         <div id="grade" class="grade" aria-live="polite" aria-relevant="additions removals"></div>
-        <p id="vazio" hidden>Nenhum projeto encontrado. Tente outra palavra.</p>
+        <p id="vazio" class="vazio" hidden>Nenhum projeto encontrado. Tente outra busca.</p>
+      </section>
+
+      <section id="sobre" class="secao-sobre" aria-labelledby="titulo-sobre">
+        <div>
+          <p class="sobretitulo">UM POUCO SOBRE O TRABALHO</p>
+          <h2 id="titulo-sobre">Aprender, construir<br />e melhorar continuamente<span>.</span></h2>
+        </div>
+        <div class="sobre-texto">
+          <p>O foco está em desenvolver soluções úteis, com atenção à clareza, organização e funcionamento. Cada projeto é uma oportunidade de estudar, testar ideias e evoluir a implementação.</p>
+          <p class="sobre-tecnologias">HTML5 <i>·</i> CSS3 <i>·</i> JavaScript <i>·</i> Supabase <i>·</i> PostgreSQL <i>·</i> Cloudflare Workers <i>·</i> Git</p>
+        </div>
       </section>
     </main>
-    <footer><span>© 2026 Leandro Dev 7</span><a href="https://github.com/Leandrodev7" target="_blank" rel="noopener noreferrer">GitHub</a></footer>
+
+    <footer>
+      <a href="#inicio" class="marca marca-footer"><span class="marca-simbolo">L<span>.</span></span><span class="marca-texto">LEANDRO <strong>DEV 7</strong></span></a>
+      <span class="copyright">© 2026 · Feito com atenção aos detalhes.</span>
+      <a class="footer-link" href="https://github.com/Leandrodev7" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </footer>
     <script src="script.js" defer></script>
   </body>
 </html>
