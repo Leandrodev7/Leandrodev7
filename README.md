@@ -1,12 +1,12 @@
 # Leandro Dev 7
 
-Desenvolvedor front-end em formação, com foco em aplicações web, organização de dados e soluções práticas para problemas reais.
+**Desenvolvedor front-end**, com foco em aplicações web, organização de dados e soluções práticas para problemas reais.
 
-<p align="center">
-  <a href="https://leandrodev7.dpdns.org/"><strong>ACESSE O PORTFÓLIO OFICIAL</strong></a>
-</p>
+## Portfólio oficial
 
-O portfólio reúne os projetos selecionados, apresenta meu trabalho e centraliza os principais canais de contato.
+[**leandrodev7.dpdns.org**](https://leandrodev7.dpdns.org/)
+
+O portfólio é a principal apresentação do meu trabalho. Reúne projetos selecionados, demonstrações e informações de contato.
 
 ## Projetos selecionados
 
