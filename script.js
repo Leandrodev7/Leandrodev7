@@ -1,12 +1,21 @@
 const projetos = [
   {
+    nome: "MACCHINA-ENGINE",
+    categoria: "Gestão de estoque e operações",
+    descricao: "Sistema de loja de autopeças com API FastAPI, PostgreSQL, catálogo, controle de estoque, compatibilidade veicular confirmada, orçamentos versionados, autenticação e permissões no servidor. Funcional e testado localmente; ainda sem publicação em produção.",
+    link: "https://github.com/Leandrodev7/MACCHINA-ENGINE#readme",
+    acao: "Ler documentação ↗",
+    repositorio: "https://github.com/Leandrodev7/MACCHINA-ENGINE",
+    status: "PROJETO LOCAL TESTADO",
+    principal: true
+  },
+  {
     nome: "Campeonato Profissional V4",
     categoria: "Gestão esportiva",
     descricao: "Aplicação pública para consulta de temporadas, classificação, equipes e histórico de campeonatos. Os dados são disponibilizados por uma projeção pública no Supabase.",
     link: "https://campeonato-profissional-v4.leandromassuquetto.workers.dev/",
     repositorio: "https://github.com/Leandrodev7/Campeonato-Profissional-V4",
-    status: "DEMONSTRAÇÃO PÚBLICA",
-    principal: true
+    status: "DEMONSTRAÇÃO PÚBLICA"
   },
   {
     nome: "CICLO",
@@ -51,7 +60,7 @@ const busca = document.getElementById("busca");
 const contador = document.getElementById("contador");
 
 function limpar(texto) {
-  return texto.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  return texto.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase();
 }
 
 function criarLink(rotulo, endereco) {
@@ -97,7 +106,7 @@ function criarCartao(projeto, indice) {
   const acoes = document.createElement("div");
   acoes.className = "acoes";
   acoes.append(
-    criarLink("Abrir demonstração ↗", projeto.link),
+    criarLink(projeto.acao || "Abrir demonstração ↗", projeto.link),
     criarLink("Ver repositório ↗", projeto.repositorio)
   );
   cartao.append(acoes);
