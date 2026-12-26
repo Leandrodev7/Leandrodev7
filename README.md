@@ -10,6 +10,12 @@ O portfólio é a principal apresentação do meu trabalho. Reúne projetos sele
 
 ## Projetos selecionados
 
+### MACCHINA-ENGINE
+Sistema de gestão de estoque e operações para uma loja de autopeças, com API FastAPI, PostgreSQL e frontend em HTML, CSS e JavaScript. Inclui catálogo, movimentações de estoque auditáveis, compatibilidade veicular confirmada, orçamentos versionados, autenticação e permissões verificadas no backend.
+- **Estado:** funcional e testado localmente; ainda não publicado em produção nem validado por auditoria externa.
+- [Documentação](https://github.com/Leandrodev7/MACCHINA-ENGINE#readme)
+- [Código-fonte](https://github.com/Leandrodev7/MACCHINA-ENGINE)
+
 ### Massu Inteligência Financeira
 Aplicação de organização financeira e acompanhamento de informações pessoais, com estrutura de autenticação e persistência de dados.
 - [Demonstração](https://massu-inteligencia-financeira.leandromassuquetto.workers.dev/)
@@ -38,6 +44,7 @@ Site institucional de apresentação de serviços e soluções do setor de marce
 ## Tecnologias
 
 - HTML5, CSS3 e JavaScript
+- Python e FastAPI
 - Supabase e PostgreSQL
 - Cloudflare Workers
 - Git e GitHub
