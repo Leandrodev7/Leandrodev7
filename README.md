@@ -41,6 +41,11 @@ Site institucional de apresentação de serviços e soluções do setor de marce
 - [Demonstração](https://roma-marcenaria.leandromassuquetto.workers.dev/)
 - [Código-fonte](https://github.com/Leandrodev7/roma-marcenaria)
 
+### ECU Simulator
+Simulador interativo de motor e ECU para navegador, executado por um binário WebAssembly (C11), com decoder 60-2, ondas CKP/CMP, sincronismo, avanço de ignição, dwell, injeção de falhas e 8 cenários reproduzíveis. **Todos os dados são simulados** (geometria CMP sintética de bancada, sem placa, sensor ou hardware real); não deve ser instalado em veículo.
+- [Demonstração](https://ecu-simulador-static.leandromassuquetto.workers.dev/)
+- [Código-fonte](https://github.com/Leandrodev7/ecu-simulador)
+
 ## Tecnologias
 
 - HTML5, CSS3 e JavaScript
