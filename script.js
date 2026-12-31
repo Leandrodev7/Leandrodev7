@@ -10,12 +10,20 @@ const projetos = [
     principal: true
   },
   {
-    nome: "Campeonato Profissional V4",
-    categoria: "Gestão esportiva",
-    descricao: "Aplicação pública para consulta de temporadas, classificação, equipes e histórico de campeonatos. Os dados são disponibilizados por uma projeção pública no Supabase.",
-    link: "https://campeonato-profissional-v4.leandromassuquetto.workers.dev/",
-    repositorio: "https://github.com/Leandrodev7/Campeonato-Profissional-V4",
-    status: "DEMONSTRAÇÃO PÚBLICA"
+    nome: "Distribuidora São Judas Tadeu",
+    categoria: "Site institucional · cliente autorizado",
+    descricao: "Site institucional de uma distribuidora de bebidas, água e gás em Santa Felicidade, Curitiba. Projeto de cliente apresentado com autorização do proprietário.",
+    link: "https://site-sao-judas-tadeu.leandromassuquetto.workers.dev/",
+    acao: "Abrir site ↗",
+    status: "SITE PUBLICADO"
+  },
+  {
+    nome: "A Gás Curitiba",
+    categoria: "Site institucional · cliente autorizado",
+    descricao: "Site institucional da A Gás Curitiba, com apresentação da empresa e informações para atendimento e pedidos.",
+    link: "https://a-gas-curitiba.leandromassuquetto.workers.dev/",
+    acao: "Abrir site ↗",
+    status: "SITE PUBLICADO"
   },
   {
     nome: "CICLO",
@@ -60,7 +68,7 @@ const busca = document.getElementById("busca");
 const contador = document.getElementById("contador");
 
 function limpar(texto) {
-  return texto.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase();
+  return texto.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 }
 
 function criarLink(rotulo, endereco) {
@@ -105,10 +113,12 @@ function criarCartao(projeto, indice) {
 
   const acoes = document.createElement("div");
   acoes.className = "acoes";
-  acoes.append(
-    criarLink(projeto.acao || "Abrir demonstração ↗", projeto.link),
-    criarLink("Ver repositório ↗", projeto.repositorio)
-  );
+  acoes.append(criarLink(projeto.acao || "Abrir demonstração ↗", projeto.link));
+
+  if (projeto.repositorio) {
+    acoes.append(criarLink("Ver repositório ↗", projeto.repositorio));
+  }
+
   cartao.append(acoes);
   return cartao;
 }
