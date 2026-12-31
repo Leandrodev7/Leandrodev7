@@ -26,10 +26,9 @@ Projeto de demonstração para gestão de assinaturas, planos e clientes. O flux
 - [Demonstração](https://ciclo.leandromassuquetto.workers.dev/)
 - [Código-fonte](https://github.com/Leandrodev7/CICLO)
 
-### Campeonato Profissional V4
-Aplicação para consulta e gerenciamento de campeonatos, com equipes, classificação, jogos, artilharia e temporadas.
-- [Demonstração](https://campeonato-profissional-v4.leandromassuquetto.workers.dev/)
-- [Código-fonte](https://github.com/Leandrodev7/Campeonato-Profissional-V4)
+### Distribuidora São Judas Tadeu
+Site institucional de uma distribuidora de bebidas, água e gás em Santa Felicidade, Curitiba. Projeto de cliente apresentado com autorização do proprietário.
+- [Site publicado](https://site-sao-judas-tadeu.leandromassuquetto.workers.dev/)
 
 ### Paraná Log Express
 Ferramenta de apoio à gestão de entregas e transporte, com cálculos de frete, combustível, pedágios, despesas e margem.
