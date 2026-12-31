@@ -30,6 +30,10 @@ Projeto de demonstração para gestão de assinaturas, planos e clientes. O flux
 Site institucional de uma distribuidora de bebidas, água e gás em Santa Felicidade, Curitiba. Projeto de cliente apresentado com autorização do proprietário.
 - [Site publicado](https://site-sao-judas-tadeu.leandromassuquetto.workers.dev/)
 
+### A Gás Curitiba
+Site institucional da A Gás Curitiba, com apresentação da empresa e informações para atendimento e pedidos.
+- [Site publicado](https://a-gas-curitiba.leandromassuquetto.workers.dev/)
+
 ### Paraná Log Express
 Ferramenta de apoio à gestão de entregas e transporte, com cálculos de frete, combustível, pedágios, despesas e margem.
 - [Demonstração](https://parana-log-express.leandromassuquetto.workers.dev/)
